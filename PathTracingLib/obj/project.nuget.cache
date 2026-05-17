@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "socK4bOWLpk=",
+  "success": true,
+  "projectFilePath": "E:\\проект 11 класс\\PathTracingRenderer\\PathTracingLib\\PathTracingLib.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\urban\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.2\\microsoft.win32.systemevents.10.0.2.nupkg.sha512",
+    "C:\\Users\\urban\\.nuget\\packages\\system.drawing.common\\10.0.2\\system.drawing.common.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

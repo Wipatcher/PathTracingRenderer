@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PathTracingLib", "PathTracingLib\PathTracingLib.csproj", "{0D2C7BFE-96F2-4250-98BD-0F0501514201}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestApp", "TestApp\TestApp.csproj", "{A62AC20C-0BF0-4E97-BCD7-1C2A956C5E3D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{42284462-3EB2-46F2-B53F-47EDE4B81326}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0D2C7BFE-96F2-4250-98BD-0F0501514201}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D2C7BFE-96F2-4250-98BD-0F0501514201}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D2C7BFE-96F2-4250-98BD-0F0501514201}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D2C7BFE-96F2-4250-98BD-0F0501514201}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A62AC20C-0BF0-4E97-BCD7-1C2A956C5E3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A62AC20C-0BF0-4E97-BCD7-1C2A956C5E3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A62AC20C-0BF0-4E97-BCD7-1C2A956C5E3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A62AC20C-0BF0-4E97-BCD7-1C2A956C5E3D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
